@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soul Art Studio</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f") no-repeat center center fixed;
+      background-size: cover;
+      color: #333;
+      line-height: 1.6;
+      position: relative;
+    }
+    /* Overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(255, 255, 255, 0.85);
+      z-index: -1;
+    }
+    header {
+      background: rgba(255,255,255,0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      gap: 15px;
+      border-bottom: 2px solid #e6e6e6;
+    }
+    header img {
+      height: 60px;
+      width: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+      font-family: 'Great Vibes', cursive; /* Alexis style font */
+      font-weight: normal;
+      background: linear-gradient(90deg, #007BFF, #00C6FF);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 1px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+    .gallery-item {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s ease;
+    }
+    .gallery-item:hover {
+      transform: scale(1.03);
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .gallery-item button {
+      margin: 12px 0;
+      padding: 10px 16px;
+      border: none;
+      border-radius: 8px;
+      background: #007BFF;
+      color: #fff;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .gallery-item button:hover {
+      background: #0056b3;
+    }
+    .description {
+      background: rgba(255,255,255,0.9);
+      padding: 20px;
+      max-width: 800px;
+      margin: 20px auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .description h2 {
+      text-align: center;
+      margin-bottom: 15px;
+      background: linear-gradient(90deg, #007BFF, #00C6FF);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-family: 'Great Vibes', cursive;
+      font-size: 32px;
+    }
+    .description p {
+      text-align: justify;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Replace with your own logo -->
+    <img src="2.png" alt="Soul Art Studio Logo">
+    <h1>Soul Art Studio</h1>
+  </header>
+
+  <section class="gallery">
+ <div class="gallery-item">
+      <img src="photo.jpeg" alt="Frame 1">
+      <button>View More</button>
+    </div>
+    <div class="gallery-item">
+      <img src="pencil.jpeg" alt="Frame 1">
+      <button>View More</button>
+    </div>
+    <div class="gallery-item">
+      <img src="join.jpeg" alt="Frame 2">
+      <button>View More</button>
+    </div>
+    <div class="gallery-item">
+      <img src="1.jpeg" alt="Frame 3">
+      <button>View More</button>
+    </div>
+  </section>
+<div align='center'>
+    <h2>🖼️ Frames at Soul Art Studio</h2>
+    <p>
+      Turn your memories into timeless art with our wide range of frames.
+    </p>
+    <p>
+      ✨ <b>Models:</b><br>
+      Pencil Sketch Frames – hand-drawn from your photos, classic & elegant.<br>
+      LED Frames – glowing designs that light up your memories.<br>
+      Photo Join Frames – multiple photos joined into one creative story.<br>
+      Personalized Frames – custom-made with your photo, name, date, or message.
+    </p>
+    <p>
+      📏 <b>Sizes Available:</b>MINI, A3, A4, A5, A6
+    </p>
+    <p>
+      💰 <b>Pricing:</b> Varies by Size (MINI,A3, A4, A5, A6) and Model (LED,<br> Pencil Sketch,
+ Photo Join, Personalized). Prices increase or decrease based on your choice.
+    </p>
+    <p>
+      🎁 Perfect for birthdays, weddings, anniversaries, or just keeping your favorite memories alive.
+    </p>
+    <p>
+      ✨ Pick your size, choose your model — we’ll frame your story your way.
+    </p>
+</div>
+  
+
+</body>
+</html>
